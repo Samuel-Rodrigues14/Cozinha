@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Receitas | Cozinha</title>
     <link rel="stylesheet" href="Css/receitas.css">
+    <script src="Js/script.js" defer></script>
 </head>
 <body>
     <header>
         <h2>Cozinha</h2>
         <search>
-            <input type="search" placeholder="Pesquisar receita...">
+            <input type="search" id="busca-receitas" aria-label="Pesquisar receitas pelo nome" placeholder="Pesquisar receita...">
         </search>
     </header>
     <main>
@@ -20,24 +21,49 @@
             <div class="card">
                 <h2>Panqueca</h2>
                 <p>Faça uma panqueca deliciosa com ingredientes simples.</p>
-                <a href="ReceitaPanqueca.html">Ver receita</a>
+                <div class="card-image">
+                    <img src="img/panquecas-americanas.png" alt="Panquecas americanas empilhadas">
+                </div>
+                <a class="recipe-link" data-transition href="ReceitaPanqueca.html">
+                    Ver receita
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                </a>
             </div>
             <div class="card">
                 <h2>Bolo de Cenoura</h2>
-                <p>Prepare um bolo de cenoura muito e saboroso.</p>
-                <a href="ReceitaBolo.html">Ver receita</a>
+                <p>Prepare um bolo de cenoura fofinho e saboroso.</p>
+                <div class="card-image">
+                    <img src="img/bolo-de-cenoura.webp" alt="Bolo de cenoura com cobertura de chocolate">
+                </div>
+                <a class="recipe-link" data-transition href="ReceitaBolo.html">
+                    Ver receita
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                </a>
             </div>
             <div class="card">
                 <h2>Brownie</h2>
-                <p>Preparar um brownie indulgente e saboroso.</p>
-                <a href="ReceitaBrownie.html">Ver receita</a>
+                <p>Experimente um brownie indulgente e saboroso.</p>
+                <div class="card-image">
+                    <img src="img/Brownie.jpg" alt="Brownies de chocolate">
+                </div>
+                <a class="recipe-link" data-transition href="ReceitaBrownie.html">
+                    Ver receita
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                </a>
             </div>
             <div class="card">
                 <h2>Bife Assado</h2>
                 <p>Se delicie com um bife saboroso e semiprofissional.</p>
-                <a href="ReceitaBife.html">Ver receita</a>
+                <div class="card-image">
+                    <img src="img/bife.jpg" alt="Bife assado pronto para servir">
+                </div>
+                <a class="recipe-link" data-transition href="ReceitaBife.html">
+                    Ver receita
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                </a>
             </div>
         </section>
+        <p class="sem-resultados" role="status" hidden>Nenhuma receita encontrada com esse nome.</p>
         <div class="em-breve">
             <h2>Mais em breve</h2>
             <p>Mais receitas estão por vir, aproveite cada momento e sabor!</p>
