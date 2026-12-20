@@ -1,0 +1,84 @@
+:root{
+    --cor-destaque: #E87524;
+    --cor-fundo: #FFF3E0;
+    --cor-detalhe: #657153;
+    --cor-texto: #493528;
+    --radio-borda: 10px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Raleway, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+h1, h2, p{
+    padding: 5px;
+}
+
+.receitas{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+a{
+    display: inline-block;
+    background-color: var(--cor-destaque);
+    text-decoration: none;
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: var(--radio-borda);
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.card{
+    background-color: white;
+    border-radius: var(--radio-borda);
+    border: 2px solid transparent;
+    width: 95%;
+    height: 50vh;
+    margin: 2vh;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.03);
+    border-color: var(--cor-destaque);
+}
+
+a:hover{
+    transform: scale(1.07);
+}
+
+@media (max-width: 600px){
+    .receitas{
+        grid-template-columns: 1fr;
+    }
+}
+
+.em-breve{
+    background-color: var(--cor-texto);
+    background-color: color-mix(in srgb, var(--cor-texto) 85%, transparent);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    color: var(--cor-fundo);
+    border: 2px solid transparent;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    width: 95%;
+    height: 20vh;
+    margin: 2vh;
+    border-radius: var(--radio-borda);
+}
+
+.em-breve:hover{
+    transform: scale(1.03);
+    border-color: var(--cor-detalhe);
+}
